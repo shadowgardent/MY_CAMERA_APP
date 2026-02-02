@@ -1,0 +1,39 @@
+name: my_camera_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # กล้องเวอร์ชันเสถียร
+  camera: ^0.11.3
+  # ตัวจัดการ Path
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  # ตัวบันทึกรูป (ใช้ตัว Plus แทนตัวเก่า)
+  gallery_saver_plus: ^3.2.9
+
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
